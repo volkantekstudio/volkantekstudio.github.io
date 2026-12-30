@@ -1,0 +1,68 @@
+{
+  "name": "Volkan Tek Studio",
+  "developer": "Volkan Tek",
+  "url": "https://volkantekstudio.github.io",
+  "email": "businesstek2905@gmail.com",
+  "year": 2026,
+  "date": {
+    "tr": "30 Aralık 2026",
+    "en": "30 December 2026"
+  },
+  "home": {
+    "tr": {
+      "title": "Her uygulama tek bir işi iyi yapar",
+      "text": "Volkan Tek Studio, iPhone ve iPad için uygulamalar geliştirir.",
+      "apps": "Uygulamalar",
+      "all": "Bütün uygulamalar",
+      "more": "{} uygulamasını tanı",
+      "legal": "Destek ve yasal metinler",
+      "contact": "Bize yaz",
+      "contacttext": "Soru, öneri veya hata bildirimi için:"
+    },
+    "en": {
+      "title": "Each app does one thing well",
+      "text": "Volkan Tek Studio makes apps for iPhone and iPad.",
+      "apps": "Apps",
+      "all": "All apps",
+      "more": "Meet {}",
+      "legal": "Support and legal",
+      "contact": "Write to us",
+      "contacttext": "For questions, ideas or bug reports:"
+    }
+  },
+  "apps": [
+    {
+      "id": "duyduy",
+      "name": "DuyDuy",
+      "tr": {
+        "line": "Kulağını her gün biraz daha geliştir",
+        "about": "Sesleri dinle, söyle, ritimleri vur, ezgileri yaz. Müzik yetenek sınavına hazırlananlar ve kulağını geliştirmek isteyen herkes için.",
+        "status": "App Store’da yakında",
+        "points": [
+          "Sesini ve ritmini anında kontrol eder",
+          "Yetenek sınavı provası",
+          "Bütün dersler ücretsiz"
+        ]
+      },
+      "en": {
+        "line": "Train your ear a little every day",
+        "about": "Listen and sing back, tap rhythms and write down melodies. For music school applicants and anyone who wants a better ear.",
+        "status": "Coming soon to the App Store",
+        "points": [
+          "Checks your pitch and rhythm right away",
+          "Mock exams for music schools",
+          "Every lesson is free"
+        ]
+      },
+      "colors": [
+        "#5a2bf0",
+        "#1a0a55"
+      ],
+      "stage": "#0a0224",
+      "shots": [
+        "home",
+        "melody"
+      ]
+    }
+  ]
+}
